@@ -914,6 +914,13 @@
       "CoordinateInterpolator { ${1:}}"
     ]
   },
+  "CoordinateInterpolator1D": {
+    "prefix": "CoordinateInterpolator1D",
+    "description": "",
+    "body": [
+      "CoordinateInterpolator1D { ${1:}}"
+    ]
+  },
   "CoordinateInterpolator2D": {
     "prefix": "CoordinateInterpolator2D",
     "description": "",
@@ -1556,6 +1563,20 @@
     "description": "",
     "body": [
       "MicrophoneSource { ${1:}}"
+    ]
+  },
+  "MorphTarget": {
+    "prefix": "MorphTarget",
+    "description": "",
+    "body": [
+      "MorphTarget { ${1:}}"
+    ]
+  },
+  "MorphTargets": {
+    "prefix": "MorphTargets",
+    "description": "",
+    "body": [
+      "MorphTargets { ${1:}}"
     ]
   },
   "MotorJoint": {
@@ -8012,6 +8033,13 @@
       "targetObject"
     ]
   },
+  "targets": {
+    "prefix": "targets",
+    "description": "",
+    "body": [
+      "targets"
+    ]
+  },
   "tau": {
     "prefix": "tau",
     "description": "",
@@ -8710,6 +8738,13 @@
     "description": "",
     "body": [
       "weightTransferFunction2"
+    ]
+  },
+  "weights": {
+    "prefix": "weights",
+    "description": "",
+    "body": [
+      "weights"
     ]
   },
   "whichChoice": {
